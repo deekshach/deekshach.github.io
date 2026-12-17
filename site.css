@@ -1,0 +1,16 @@
+/* Shared rules for every page. Most styling sits inline on the elements. */
+html { -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+
+/* Phones and narrow windows */
+@media (max-width: 720px) {
+  .wrap { padding-left: 22px !important; padding-right: 22px !important; }
+  h1 { font-size: 44px !important; }
+  h2 { font-size: 36px !important; }
+  .tl-row { gap: 16px !important; }
+  .tl-date { flex-basis: 84px !important; font-size: 16px !important; }
+  .gal-box { height: 300px !important; padding: 14px 14px 0 !important; }
+  #hero { margin-top: 130px !important; }
+  #tophero { background-size: auto 220px !important; }
+}
